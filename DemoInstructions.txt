@@ -1,0 +1,7 @@
+Barn Tracker - PHP/MySQL capstone
+1. Start Apache + MySQL (XAMPP).
+2. Import schema.sql (phpMyAdmin > Import). It creates the "barn" database with sample data and the login user.
+   (Already have the database? Run update_v4.sql once in the SQL tab to add the users table.)
+3. Put this folder in htdocs and open http://localhost/barn_tracker/
+4. Log in with:  admin / CSC120Fall2026!
+5. If your MySQL password isn't blank, edit db.php.
